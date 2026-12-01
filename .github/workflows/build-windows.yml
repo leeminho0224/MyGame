@@ -24,7 +24,7 @@ jobs:
 
       - name: Build EXE
         run: |
-          pyinstaller --noconfirm --clean --onefile --windowed --name MyGame --collect-all customtkinter --collect-all darkdetect "이민호게임파일.py"
+          pyinstaller --noconfirm --clean --onefile --windowed --name MyGame --collect-all customtkinter --collect-all darkdetect game.py
 
       - name: Upload EXE
         uses: actions/upload-artifact@v4
